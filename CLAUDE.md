@@ -1,4 +1,4 @@
-# Threads Job Search
+# Social Job Search
 
 Chrome MV3 side-panel extension that helps people search for jobs and talent on Threads using Threads' own search and composer. There is no backend, no Threads API, and no scraping.
 

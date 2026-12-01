@@ -1,6 +1,6 @@
-# Threads Job Search
+# Social Job Search
 
-A Chrome side-panel extension for finding jobs and talent on Threads with Threads' own search. It builds a search query and opens it in a **new tab**. That is all it does with Threads.
+A Chrome side-panel extension for finding jobs and talent on social media. It currently supports Threads only. It searches Threads with Threads' own search. It builds a search query and opens it in a **new tab**. That is all it does with Threads.
 
 - No backend, no Threads API, no scraping, no content scripts, no reading of Threads pages.
 - It never reads, reuses, or overwrites your existing tabs.

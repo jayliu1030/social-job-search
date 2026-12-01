@@ -200,3 +200,17 @@ The PO loaded `dist/` (v0.2.0) in their own Chrome and ran searches on Threads. 
 | Warnings, rate limits or verification prompts | None reported | |
 
 These are single-session observations, not long-term confirmation (§14). Still to do: compare with 最新排序 off, and run the full manual checklist.
+
+## 12. POC-S12 Update — Threads Terms of Use (2026-12-01)
+
+Source: the PO pasted the Threads Terms of Use (Traditional Chinese, last updated 2025-05-28) into the session. The agent reviewed the text; it did not fetch the page.
+
+| Clause | Content (summary) | Product impact |
+| --- | --- | --- |
+| §3(a)(iv) | Bans bots, crawlers, scrapers or other automated means that access Threads to monitor, extract, copy or collect data, and bans doing the same manually | No conflict. The extension reads no pages and collects no data; it only opens a search URL on the user's click. **Constraint for deferred features:** bookmarks and analytics must stay user-initiated and small-scale, with no bulk storage of Threads content. |
+| §3(a)(iii) | Bans circumventing technical or content protections | No conflict |
+| §3(a)(ii) | Bans malware | Not applicable |
+| §3(a)(i) | Bans using the Threads service for any commercial purpose | Personal job search: no conflict. **Must be reviewed before any public or commercial release (G3).** |
+| §3(b) | The Instagram Terms (「您的承諾」) also apply | **NOT RUN.** Not read yet. |
+
+POC-S12 status: Threads Terms reviewed, with no conflict found for personal, click-only use. Still **PARTIAL**: the Instagram Terms 「您的承諾」 section is not read. G1 is the PO's decision.
