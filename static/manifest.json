@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Threads Job Search",
+  "short_name": "Job Search",
+  "version": "0.2.0",
+  "description": "用 Threads 原生搜尋找工作、找人才。本機儲存，不讀取 Threads 頁面。",
+  "minimum_chrome_version": "116",
+  "action": { "default_title": "開啟 Threads Job Search" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["sidePanel", "storage"],
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

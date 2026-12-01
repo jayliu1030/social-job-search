@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Threads Job Search</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <h1>Threads Job Search</h1>
+    <div class="segmented" role="tablist" aria-label="模式">
+      <button type="button" role="tab" data-mode="job">找工作</button>
+      <button type="button" role="tab" data-mode="talent">找人才</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <form id="search-form">
+        <input id="keyword" type="search" autocomplete="off" maxlength="100" placeholder="職稱、技能或產業，例如：前端、PM、行銷" />
+        <div class="options">
+          <label><input type="checkbox" id="intent-enabled" /> 加上意圖詞</label>
+          <input id="intent-term" type="text" autocomplete="off" maxlength="20" class="inline" aria-label="意圖詞" />
+          <label><input type="checkbox" id="opt-recent" /> 最新排序</label>
+        </div>
+
+        <div class="preview" aria-live="polite">
+          <div class="preview-label">搜尋預覽</div>
+          <div id="preview-query" class="preview-query"></div>
+          <div id="preview-meta" class="preview-meta"></div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="search-btn" class="primary">在新分頁搜尋 Threads</button>
+          <button type="button" id="save-search">＋ 儲存</button>
+          <button type="button" id="clear-form" class="link">清空</button>
+        </div>
+        <div id="nav-error" class="error" hidden>
+          <span id="nav-error-msg"></span>
+          <a id="fallback-link" target="_blank" rel="noopener noreferrer">手動開啟 Threads 搜尋</a>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>建議 Tag <span class="sub">點選只會加入搜尋條件，不會立即搜尋</span></h2>
+      <div id="tag-groups"></div>
+      <form id="custom-tag-form" class="search-row small">
+        <input id="custom-tag" type="text" autocomplete="off" placeholder="新增自訂 Tag" maxlength="30" />
+        <button type="submit">新增</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>常用搜尋</h2>
+      <ul id="saved-list" class="list"></ul>
+      <p class="empty" id="saved-empty">尚無儲存的搜尋。設定條件後點「＋ 儲存」。</p>
+    </section>
+
+    <section>
+      <h2>最近搜尋 <button type="button" id="clear-history" class="link right">清除</button></h2>
+      <ul id="history-list" class="list"></ul>
+      <p class="empty" id="history-empty">尚無搜尋紀錄。</p>
+    </section>
+  </main>
+
+  <footer>
+    點列表文字可載入條件；點「搜尋」才會開啟新分頁。所有資料只存在本機瀏覽器。
+    「最新排序」與 Tag 均為未驗證的搜尋輔助，結果以 Threads 實際頁面為準。
+  </footer>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
